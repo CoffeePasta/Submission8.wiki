@@ -26,6 +26,7 @@ Pada permainan ini akan diimplementasikan fitur-fitur berikut:
 ## Technical Overview
 ### Target System Requirements
 **Platform/OS :** Android 4.2 (API Level 17)
+
 **RAM** : 512MB
 
 ### Tools Used
@@ -33,10 +34,24 @@ Pada permainan ini akan diimplementasikan fitur-fitur berikut:
 |------|-----|--------|
 |Prog|Unity3D|2018.3.3f1|
 |prog|Java sdk|jdk_v1.8.0_152 and jre_v1.8.0|
+|Prog|Visual Studio Community|2017|
 
 ### Engines & Middleware
+Game ini akan dibuat dengan menggunakan Unity3D game engine. Template project yang digunakan adalah 2D, sehingga physics dalam game juga
+menggunakan fitur Physics2D dari Unity.
+
 ### File Format
+| Type | Format | Explanation |
+|------|-----|--------|
+|Image Asset|.png|Image (sprite, texture, etc) used in game |
+|Code Script|.cs|C# Game script | 
+|Data|.JSON|Save data|
+
 ### Technical Code
+|  |  |
+|------|-----|
+|**Platform**|Android Mobile|
+|**Programming Language**|C#|
 
 ***
 
