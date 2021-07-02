@@ -13,8 +13,8 @@ Tujuan dibuatnya game ini adalah fleksibilitasnya, dimana pemain dapat memainkan
 
 ### Project Scope
 Pada permainan ini akan diimplementasikan fitur-fitur berikut:
-* Auto Resource Collect
-* Tap Resource Collect
+* Auto Gold Collect
+* Tap Gold Collect
 * Resource Unlock
 * Resource Level Upgrade
 * Achievement
@@ -56,25 +56,35 @@ menggunakan fitur Physics2D dari Unity.
 ***
 
 ## Technical Feature
-### Auto Resource Collect
+### Auto Gold Collect
 Resource berupa gold secara otomatis didapatkan seiring waktu, namun jumlahnya lebih sedikit daripada mendapatkannya secara manual (tap layar).
-#### Implementation
+#### Implementation 1 - GameManager
+Ditambahkan didalam fungsi update pada game manager.
 #### Selected Implementation
+Karena tidak ada currency lain selain gold, misalnya silver atau copper, serta gold perlu diakses secara mudah karena merupakan elemen utama.
 
-### Tap Resource Collect
+### Tap Gold Collect
 Resource berupa gold didapatkan dengan tap layar.
-#### Implementation
+#### Implementation 1 - GameManager
+Ditambahkan kedalam fungsi pada game manager dengan me-reference input dari UI button.
+#### Implementation 2 - Tap area
+Tambahkan script pada UI area tap, kemudian akses fungsi GameManager untuk merubah value.
 #### Selected Implementation
+Tap area, karena akses ke game manager lebih mudah karena access modifier script manager tersebut static.
 
 ### Resource Unlock
-Membuka resource, perolehan dari setiap resource collect meningkat drastis.
-#### Implementation
+Membuka resource, perolehan dari setiap gold collect meningkat drastis.
+#### Implementation - ResourceController
+Jenis resource diatur melalui gamemanager
 #### Selected Implementation
+Menggunakan resourceController, karena perbedaan resource satu dengan lainnya tidak signifikan
 
 ### Resource Level Upgrade
-Meningkatkan tingkatan resource tertentu, perolehan dari resource collect meningkat.
-#### Implementation
+Meningkatkan resource tertentu, perolehan dari gold collect meningkat.
+#### Implementation - ResourceController
+Jenis resource diatur melalui gamemanager
 #### Selected Implementation
+Menggunakan resourceController, karena perbedaan resource satu dengan lainnya tidak signifikan
 
 ### Achievement
 Penghargaan yang diberikan ketika pemain berhasil mencapai kondisi tertentu, yang akan diimplementasikan disini adalah jumlah gold dan status dari resource.
