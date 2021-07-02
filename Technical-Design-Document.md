@@ -58,24 +58,38 @@ menggunakan fitur Physics2D dari Unity.
 ## Technical Feature
 ### Auto Resource Collect
 Resource berupa gold secara otomatis didapatkan seiring waktu, namun jumlahnya lebih sedikit daripada mendapatkannya secara manual (tap layar).
+#### Implementation
+#### Selected Implementation
 
 ### Tap Resource Collect
 Resource berupa gold didapatkan dengan tap layar.
+#### Implementation
+#### Selected Implementation
 
 ### Resource Unlock
 Membuka resource, perolehan dari setiap resource collect meningkat drastis.
+#### Implementation
+#### Selected Implementation
 
 ### Resource Level Upgrade
 Meningkatkan tingkatan resource tertentu, perolehan dari resource collect meningkat.
+#### Implementation
+#### Selected Implementation
 
 ### Achievement
 Penghargaan yang diberikan ketika pemain berhasil mencapai kondisi tertentu, yang akan diimplementasikan disini adalah jumlah gold dan status dari resource.
+#### Implementation
+#### Selected Implementation
 
 ### Progress Local Save-Load
 Menyimpan progress permainan secara internal sehingga tidak diperlukan pemakaian data internet. Namun ketika data aplikasi pada perangkat dihapus, maka progress akan hilang.
+#### Implementation
+#### Selected Implementation
 
 ### Progress Cloud Save-Load
 Menyimpan progress permainan secara eksternal sehingga diperlukan pemakaian data internet. Ketika data aplikasi pada perangkat dihapus, maka progress tetap dapat dilanjutkan apabila tersedia koneksi.
+#### Implementation
+#### Selected Implementation
 
 ***
 
