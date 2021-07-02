@@ -74,36 +74,35 @@ Tap area, karena akses ke game manager lebih mudah karena access modifier script
 
 ### Resource Unlock
 Membuka resource, perolehan dari setiap gold collect meningkat drastis.
-#### Implementation - ResourceController
+#### Implementation - Resource
 Jenis resource diatur melalui gamemanager
 #### Selected Implementation
-Menggunakan resourceController, karena perbedaan resource satu dengan lainnya tidak signifikan
+Menggunakan class resource, karena perbedaan resource satu dengan lainnya tidak signifikan.
 
 ### Resource Level Upgrade
 Meningkatkan resource tertentu, perolehan dari gold collect meningkat.
-#### Implementation - ResourceController
+#### Implementation - Resource
 Jenis resource diatur melalui gamemanager
 #### Selected Implementation
-Menggunakan resourceController, karena perbedaan resource satu dengan lainnya tidak signifikan
+Menggunakan resource, karena perbedaan resource satu dengan lainnya tidak signifikan
 
 ### Achievement
 Penghargaan yang diberikan ketika pemain berhasil mencapai kondisi tertentu, yang akan diimplementasikan disini adalah jumlah gold dan status dari resource.
-#### Implementation
 #### Selected Implementation
+Melalui gameManager, instansiasi controller untuk resource class didalamnya 
 
 ### Progress Local Save-Load
 Menyimpan progress permainan secara internal sehingga tidak diperlukan pemakaian data internet. Namun ketika data aplikasi pada perangkat dihapus, maka progress akan hilang.
-#### Implementation
+#### Implementation 1 - PlayerPrefs
+Menyimpan data kedalam cache
+#### Implementation 2 - JSON
+Menyimpan data kedalam JSON
 #### Selected Implementation
+Menggunakan JSON, sehingga dapat sekaligus digunakan untuk cloud save. Selain itu, playerPrefs tidak cocok digunakan untuk menyimpan progress.
 
 ### Progress Cloud Save-Load
 Menyimpan progress permainan secara eksternal sehingga diperlukan pemakaian data internet. Ketika data aplikasi pada perangkat dihapus, maka progress tetap dapat dilanjutkan apabila tersedia koneksi.
-#### Implementation
 #### Selected Implementation
+Menggunakan Firebase sdk, karena mudah diimplementasikan, terdapat sdk jenis lainnya, serta tersedia gratis
 
 ***
-
-## Technical Design
-## Administrative Data
-## Reusable Codes
-## Other Notes
