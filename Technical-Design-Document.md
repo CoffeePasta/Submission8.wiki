@@ -13,18 +13,24 @@ Tujuan dibuatnya game ini adalah fleksibilitasnya, dimana pemain dapat memainkan
 
 ### Project Scope
 Pada permainan ini akan diimplementasikan fitur-fitur berikut:
+* Auto Resource Collect
+* Tap Resource Collect
+* Resource Unlock
+* Resource Level Upgrade
+* Achievement
+* Progress Local Save-Load
+* Progress Cloud Save-Load
 
-Unlock resource
-Upgrade level resource
-Auto-collect gold
-Tap to collect gold
-Achievement
-Local save game
-Cloud save game
 ***
 
 ## Technical Overview
+### Target System Requirements
+### Tools Used
+### Engines & Middleware
+### File Format
+### Technical Code
 
+***
 
 ## Technical Feature
 ## Technical Design
