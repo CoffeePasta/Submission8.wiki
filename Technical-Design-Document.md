@@ -25,7 +25,15 @@ Pada permainan ini akan diimplementasikan fitur-fitur berikut:
 
 ## Technical Overview
 ### Target System Requirements
+**Platform/OS :** Android 4.2 (API Level 17)
+**RAM** : 512MB
+
 ### Tools Used
+| Users | Tool | Use |
+|------|-----|--------|
+|Prog|Unity3D|2018.3.3f1|
+|prog|Java sdk|jdk_v1.8.0_152 and jre_v1.8.0|
+
 ### Engines & Middleware
 ### File Format
 ### Technical Code
